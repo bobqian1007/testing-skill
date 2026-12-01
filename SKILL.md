@@ -5,7 +5,12 @@ description: Plan and run deterministic tests for an OpenSpec change. Derive new
 
 # Verify deterministic behavior
 
-Use the change passed by [verification-skill](../verification-skill/SKILL.md). If invoked directly, use its change resolution, initialization, and testing readiness checks. Write artifacts under the selected change's `testing/` directory.
+## Operations
+
+- `check --change <id>` resolves the change through [Verification](../verification-skill/SKILL.md) and uses its read-only readiness checks for Testing. Report the target, available prerequisites, approval status when applicable, and blockers, then finish.
+- `run --change <id>` is the default for a testing request. Use the change and scope passed by Verification, or use its change resolution and initialization when invoked directly. Continue through the applicable stages below without separate invocations. Before executing, apply Verification's current readiness and approval checks even on a direct call. If execution is outside scope or blocked, preserve the completed preparation and report the pending work or blocker.
+
+Write run artifacts under the selected change's `testing/` directory.
 
 ## Test cases
 
