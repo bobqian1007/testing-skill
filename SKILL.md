@@ -14,7 +14,7 @@ Write run artifacts under the selected change's `testing/` directory.
 
 ## Test cases
 
-As soon as the PRD is available, read it and its acceptance criteria. Use the OpenSpec proposal and specs as the requirements source when the change has no standalone PRD. Review impacted interfaces and prior cases using the verification technology notes at `knowledge/technology/verification.md` in the owning control worktree. Identify affected regressions even when their expected behavior stays the same.
+As soon as the PRD is available, read it and its acceptance criteria. Use the OpenSpec proposal and specs as the requirements source when the change has no standalone PRD. Review impacted interfaces and prior cases using [Verification's material lookup](../verification-skill/SKILL.md#find-verification-materials). Use the selected sources again when preparing fixtures, choosing the test target, and selecting tools. Identify affected regressions even when their expected behavior stays the same.
 
 In `test-cases.md`, record each case's stable ID, new or regression coverage, requirement or previous-case reference, preconditions, scenario steps, and expected observable outcome. Link the source and ID of reused cases. Record any coverage gaps and their cause. Save the change's cases in version control and follow the documented component storage workflow for any shared library.
 
